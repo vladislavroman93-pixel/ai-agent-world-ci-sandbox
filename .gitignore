@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+.env
+.env.*
+!.env.example
+!.env.local.example
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/data/*.sqlite3
+.pytest_cache/
+*.py[cod]
+.DS_Store
